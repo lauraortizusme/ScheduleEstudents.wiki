@@ -1,1 +1,1 @@
-Welcome to the ScheduleEstudents wiki!
+En la página siguiente se encuentra el Taller 1 de P1 
