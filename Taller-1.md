@@ -33,3 +33,20 @@ Criterios de aceptación:
 **Visualización del horario agregado junto a los existentes:**
 
 <img width="740" height="561" alt="image" src="https://github.com/user-attachments/assets/6e8b9610-b50f-48aa-8f02-3218329c6702" />
+
+### **Agregados a la HU:**
+**Visualizar horario:**
+
+<img width="727" height="560" alt="image" src="https://github.com/user-attachments/assets/f10f337e-ccf4-4b85-9959-80439444999b" />
+
+**Editar horario:**
+
+<img width="762" height="476" alt="image" src="https://github.com/user-attachments/assets/f8512871-0009-4a1a-80ae-1843b65dfa19" />
+<img width="702" height="445" alt="image" src="https://github.com/user-attachments/assets/5bc62834-0293-4642-beb8-168fd1b10251" />
+<img width="723" height="537" alt="image" src="https://github.com/user-attachments/assets/69f0e6c1-0317-4b08-8a0b-42a9b0bf86ab" />
+
+**Eliminar horario:**
+
+<img width="713" height="227" alt="image" src="https://github.com/user-attachments/assets/8378082b-4add-41cb-a246-5d31df477098" />
+<img width="702" height="517" alt="image" src="https://github.com/user-attachments/assets/0d735e71-aa36-4059-8996-b59fd1891e9a" />
+
