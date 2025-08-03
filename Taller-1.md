@@ -35,6 +35,8 @@ Criterios de aceptación:
 <img width="740" height="561" alt="image" src="https://github.com/user-attachments/assets/6e8b9610-b50f-48aa-8f02-3218329c6702" />
 
 ### **Agregados a la HU:**
+Los llamo asi ya que fue el último commit realizado llamado Editar/Eliminar, y como tal no hacen parte del mismo criterio de aceptación, pero es importante para un buen funcionamiento
+
 **Visualizar horario:**
 
 <img width="727" height="560" alt="image" src="https://github.com/user-attachments/assets/f10f337e-ccf4-4b85-9959-80439444999b" />
